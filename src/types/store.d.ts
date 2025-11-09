@@ -1,0 +1,1 @@
+type StoreKeys = 'USER' | 'TOKEN';
